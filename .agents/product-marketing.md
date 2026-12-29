@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2026-12-29
 
 ## Product Overview
@@ -8,7 +8,7 @@
 **What it does:** The company supports procurement across chemicals, laboratory materials, life-science and vaccine-related products, food ingredients, agricultural commodities, spices, and selected industrial materials. Support may include product selection, specification alignment, quotation coordination, packaging discussions, export documentation, and shipment planning, depending on the product and order. The company also provides formulation development and manufacturing services.
 **Product category:** B2B export, import, sourcing, and supply partner; product categories include specialty chemicals, lab supplies, vaccine adjuvants, food ingredients, and agricultural products.
 **Product type:** International B2B sourcing, supply, and export services; catalog products and technical services.
-**Business model:** Sources products from manufacturers and supplies/exports them. Pricing and order terms depend on product and requirements; details not yet provided.
+**Business model:** Sources products from manufacturers and supplies/exports them. Buyers may request product pricing, specifications, and relevant product documents; availability and applicable details depend on the product and order.
 
 ## Target Audience
 **Target companies:** Importers, distributors, wholesalers, manufacturers, pharmaceutical and biotechnology companies, laboratories, food ingredient buyers, industrial companies, and agricultural commodity traders.
@@ -125,8 +125,8 @@ Candidate values for the company to confirm. Costs and enforcement examples have
 | Technical formulation support | Adjuvant catalog describes pre-formulation studies, formulation design and optimization, process scale-up, stability studies, and analytical method development and validation; user confirms these services are provided directly. Scope and order terms should be confirmed for each inquiry. |
 
 ## Goals
-**Business goal:** Not yet provided.
-**Conversion action:** Invite qualified B2B buyers to request a product inquiry or quotation with destination, required specification, quantity, and documentation needs.
+**Business goal:** Generate more qualified product inquiries over the next 3 months.
+**Conversion action:** Invite qualified B2B buyers to request product pricing, specifications, and relevant documents. Ask them to include the product, required specification or grade, quantity, destination, and documents needed so the inquiry can be assessed.
 **Current metrics:** Not provided.
 
 ## Paid Ads (optional)
@@ -140,4 +140,5 @@ Not provided; add this section if the company runs paid advertising.
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v2 (2026-12-29) — Added the 3-month goal of generating qualified product inquiries and confirmed buyers can request pricing, specifications, and relevant product documents.
 - v1 (2026-12-29) — Created initial company context from user-provided company description and product catalogs; marked unverified details as unknown.
